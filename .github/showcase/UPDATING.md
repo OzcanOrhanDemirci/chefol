@@ -51,6 +51,12 @@ The phone is where most visitors read it. The page is long: at the phone's 3x sc
 full-page shot passes Chrome's 16384 px limit and the lower part repeats the top, so
 shoot the phone at 2x when checking the bottom of the page.
 
+## The legal texts
+
+The privacy policy is the app's: `.github/site/release.mjs` writes it from a checkout of the
+app into `index.html` and `legal_texts.md`, compares both legal texts word for word, and puts
+the site live. How to call it stands at its top. A changed word is changed in the app first.
+
 ## What never goes in
 
 Every push redeploys the live site: after one, check that chefolapp.com looks as before

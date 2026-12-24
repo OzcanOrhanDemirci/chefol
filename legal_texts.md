@@ -90,7 +90,7 @@ Uygulamanın 1.0.8 ve önceki sürümlerinde tarif istekleri Cloudflare ve OpenR
 
 #### 4. NE KADAR SAKLANIYOR
 
-Hesabınız açık olduğu sürece saklanır. Hesabınızı sildiğinizde verileriniz hemen silinir, şifreli yedeklerden de en geç 30 gün içinde çıkar. Kullanım istatistikleri en fazla 14 ay tutulur. Anthropic tarif isteklerini en geç 30 gün içinde siler; kötüye kullanım şüphesiyle işaretlenenleri daha uzun saklayabilir. Bildirdiğiniz tarifin adı, nedeni ve yorumunuz, tarifleri düzeltmek için saklanır; hesabınız silindiğinde artık kime ait olduğu bilinmez. Misafir onayının tarihi, adınız olmadan saklanır.
+Hesabınız açık olduğu sürece saklanır. Hesabınızı sildiğinizde verileriniz hemen silinir, şifreli yedeklerden de en geç 30 gün içinde çıkar. Kullanım istatistikleri, siz Kullanım Koşulları'nı ve bu politikayı kabul ettiğinizde başlar; çıkış yaptığınızda, hesabınızı sildiğinizde ya da uygulama verilerini sıfırladığınızda durur ve en fazla 14 ay tutulur. Anthropic tarif isteklerini en geç 30 gün içinde siler; kötüye kullanım şüphesiyle işaretlenenleri daha uzun saklayabilir. Bildirdiğiniz tarifin adı, nedeni ve yorumunuz, tarifleri düzeltmek için saklanır; hesabınız silindiğinde artık kime ait olduğu bilinmez. Misafir onayının tarihi, adınız olmadan saklanır.
 
 #### 5. SİLME VE İZNİNİZİ GERİ ALMA
 
@@ -198,7 +198,7 @@ In versions 1.0.8 and earlier of the App, recipe requests are sent through Cloud
 
 #### 4. HOW LONG IT IS KEPT
 
-For as long as your account is open. When you delete your account your data is deleted at once, and leaves the encrypted backups within 30 days at the latest. Usage statistics are kept for 14 months at most. Anthropic deletes recipe requests within 30 days; those flagged for suspected misuse may be kept longer. The name of a recipe you report, your reason and your comment are kept to correct recipes; once your account is deleted it is no longer known whose they were. The date of a guest's consent is kept without a name.
+For as long as your account is open. When you delete your account your data is deleted at once, and leaves the encrypted backups within 30 days at the latest. Usage statistics begin when you accept the Terms of Service and this policy, stop when you sign out, delete your account or reset the app data, and are kept for 14 months at most. Anthropic deletes recipe requests within 30 days; those flagged for suspected misuse may be kept longer. The name of a recipe you report, your reason and your comment are kept to correct recipes; once your account is deleted it is no longer known whose they were. The date of a guest's consent is kept without a name.
 
 #### 5. DELETING YOUR DATA AND TAKING YOUR CONSENT BACK
 

@@ -102,6 +102,23 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
+    // An address that ends in #gizlilik or #kosullar opens that text: the footer and the deletion page point there.
+    function openFromAddress() {
+        const item = document.getElementById(location.hash.slice(1));
+        if (!item || !item.classList.contains('accordion-item')) return;
+        const text = item.querySelector('.accordion-content');
+        text.style.transition = 'none'; // unfolded at once, so the jump below knows the page's whole height
+        item.querySelector('.accordion-header').setAttribute('aria-expanded', 'true');
+        item.scrollIntoView();
+        text.style.transition = '';
+    }
+
+    window.addEventListener('hashchange', openFromAddress);
+    document.querySelectorAll('a[href^="/#"]').forEach(link => {
+        link.addEventListener('click', () => setTimeout(openFromAddress)); // also when the address already ends in it
+    });
+    openFromAddress();
+
     // --- 4. Scroll Animasyonları ---
     const revealElements = document.querySelectorAll('.reveal');
 

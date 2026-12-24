@@ -457,6 +457,11 @@ body.lang-animating .en-content {
     transition: background-color var(--transition-smooth), border-color var(--transition-smooth);
 }
 
+/* An address like /#gizlilik lands below the fixed bar */
+.accordion-item {
+    scroll-margin-top: 120px;
+}
+
 .accordion-header {
     width: 100%;
     padding: 24px 32px;
@@ -593,6 +598,29 @@ body.lang-animating .en-content {
     justify-self: end;
     font-weight: 600;
     color: var(--accent-color);
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px 28px;
+    margin-top: 28px;
+    font-size: 14px;
+}
+
+.footer-links a {
+    padding: 8px 0;
+    color: var(--text-primary);
+}
+
+.footer-note {
+    max-width: 800px;
+    margin: 20px auto 0;
+    text-align: center;
+    color: var(--text-secondary);
+    font-size: 13px;
+    text-wrap: balance;
 }
 
 /* --- SCROLL ANIMASYONU --- */

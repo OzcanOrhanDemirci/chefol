@@ -74,6 +74,17 @@
     />
 
     <link rel="stylesheet" href="style.css" />
+    <noscript>
+      <style>
+        .reveal {
+          opacity: 1;
+          transform: none;
+        }
+        .accordion-content {
+          grid-template-rows: 1fr;
+        }
+      </style>
+    </noscript>
   </head>
 
   <body>
@@ -421,7 +432,7 @@
       </section>
 
       <section class="legal reveal delay-3" id="legal-section">
-        <div class="accordion-item">
+        <div class="accordion-item" id="kosullar">
           <button
             class="accordion-header"
             aria-expanded="false"
@@ -621,7 +632,7 @@
           </div>
         </div>
 
-        <div class="accordion-item">
+        <div class="accordion-item" id="gizlilik">
           <button
             class="accordion-header"
             aria-expanded="false"
@@ -954,6 +965,12 @@
           >destek@chefolapp.com</a
         >
       </div>
+      <nav class="footer-links" aria-label="Yasal metinler / Legal">
+        <a href="/#gizlilik" class="tr-content">Gizlilik Politikası</a>
+        <a href="/#gizlilik" class="en-content">Privacy Policy</a>
+        <a href="/#kosullar" class="tr-content">Kullanım Koşulları</a>
+        <a href="/#kosullar" class="en-content">Terms of Service</a>
+      </nav>
     </footer>
 
     <script src="script.js"></script>

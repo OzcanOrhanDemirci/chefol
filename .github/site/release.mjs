@@ -143,10 +143,11 @@ const get = async (p) => {
   const r = await fetch(`${site}${p}${p.includes("?") ? "&" : "?"}v=${head.slice(0, 7)}-${Date.now()}`, { redirect: "follow" }).catch((e) => ({ status: e.message, text: () => "" }));
   return { status: r.status, text: (await r.text()).replaceAll("\r\n", "\n") };
 };
+const bare = (text) => text.replace(/^\uFEFF/, ""); // index.html begins with a byte order mark, which fetch takes off
 const until = Date.now() + 10 * 60_000;
 for (;;) {
   const [front, page] = [await get("/"), await get("/hesap-silme")];
-  if (page.status === 200 && page.text === read(files.page) && front.text === html) break;
+  if (page.status === 200 && page.text === bare(read(files.page)) && front.text === bare(html)) break;
   if (Date.now() > until) fail(`Ten minutes on, ${site} does not show this commit yet. Look at the repository's Pages build; what was pushed stays pushed.`);
   await new Promise((r) => setTimeout(r, 10_000));
 }
@@ -160,4 +161,4 @@ compare("live,", (await get("/")).text, (await get("/hesap-silme")).text, render
 for (const p of ["/style.css", "/script.js", "/assets/og-image.png"]) if ((await get(p)).status !== 200) problems.push(`live, ${p} does not answer`);
 if ((await get("/yok-boyle-bir-sayfa")).status !== 404) problems.push("live, an unknown address does not answer 404");
 if (problems.length) fail(`Live, but:\n- ${problems.join("\n- ")}`);
-console.log(`Live and looked at: ${site}/ , ${site}/hesap-silme , ${site}/legal_texts\nThe way back: git -C <this folder> revert, then the same command.`);
+console.log(`Live and looked at: ${site}/ , ${site}/hesap-silme , ${site}/legal_texts\nThe way back: git revert --no-edit ${old.slice(0, 7)}..${head.slice(0, 7)} here, then git push origin HEAD:main.`);

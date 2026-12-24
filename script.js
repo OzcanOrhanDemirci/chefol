@@ -39,12 +39,24 @@ document.addEventListener('DOMContentLoaded', () => {
     const langTrSpan = document.getElementById('lang-tr');
     const langEnSpan = document.getElementById('lang-en');
 
-    let savedLang = 'tr';
+    // The language of the first sight: the address (?lang=en), then what the visitor chose before, then the page's own
+    // default. That is Turkish; a page with data-lang-auto (the deletion page, which the stores and the app open for
+    // readers of both languages) takes the browser's language instead.
+    const askedLang = new URLSearchParams(location.search).get('lang');
+    const langs = ['tr', 'en'];
+    let startLang = langs.includes(askedLang) ? askedLang : null;
     try {
-        savedLang = localStorage.getItem('chefol_lang') || 'tr';
+        startLang = startLang || localStorage.getItem('chefol_lang');
     } catch (e) { }
+    if (!startLang && htmlElement.hasAttribute('data-lang-auto')) {
+        startLang = /^tr\b/i.test(navigator.language || '') ? 'tr' : 'en';
+    }
 
-    setLanguage(savedLang, false);
+    if (langs.includes(startLang)) {
+        applyLanguage(startLang);
+    } else {
+        applyLanguage('tr', false); // nobody chose it, so it is not remembered as a choice
+    }
 
     langToggleBtn.addEventListener('click', () => {
         const currentLang = htmlElement.getAttribute('lang');
@@ -77,10 +89,10 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     }
 
-    function applyLanguage(lang) {
+    function applyLanguage(lang, remember = true) {
         htmlElement.setAttribute('lang', lang);
         try {
-            localStorage.setItem('chefol_lang', lang);
+            if (remember) localStorage.setItem('chefol_lang', lang);
         } catch (e) { }
 
         if (lang === 'tr') {

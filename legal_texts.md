@@ -66,7 +66,7 @@ Sizin verdikleriniz:
 
 - İçerikleriniz: seçtiğiniz malzemeler, miktarları, yazdığınız istekler, tarifleriniz, notlarınız ve bildirdiğiniz tarifler.
 
-Kendiliğinden oluşanlar: kullandığınız ekranlar ve özellikler, seçilen malzemelerin adları, cihaz türü, dil ve IP adresinden çıkarılan yaklaşık (şehir düzeyinde) konum. Sağlık verileriniz bunların arasında değildir.
+Kendiliğinden oluşanlar: kullandığınız ekranlar ve özellikler, seçilen malzemelerin adları, cihaz türü, dil, uygulamanın telefonunuzdaki kurulumuna verilen bir numara ve IP adresinden çıkarılan yaklaşık (şehir düzeyinde) konum. Sağlık verileriniz bunların arasında değildir.
 
 #### 2. NE İÇİN KULLANIYORUZ
 
@@ -174,7 +174,7 @@ What you give us:
 
 - Your content: the ingredients you pick, their amounts, the wishes you type, your recipes and notes, and recipes you report.
 
-What arises by itself: the screens and features you use, the names of picked ingredients, device type, language, and an approximate (city-level) location derived from your IP address. Your health data is not among these.
+What arises by itself: the screens and features you use, the names of picked ingredients, device type, language, a number given to this installation of the App, and an approximate (city-level) location derived from your IP address. Your health data is not among these.
 
 #### 2. WHAT WE USE IT FOR
 

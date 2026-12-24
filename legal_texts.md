@@ -1,6 +1,6 @@
 # ChefOl Yasal Metinler / Legal Texts
 
-> Son Güncelleme / Last Updated: 11 Kasım 2026 / November 11, 2026
+> Son Güncelleme / Last Updated: 24 Aralık 2026 / December 24, 2026
 
 ---
 
@@ -52,53 +52,61 @@ Geliştirici, yasal mevzuattaki değişiklikler veya uygulama güncellemeleri ne
 
 ### Gizlilik Politikası ve Aydınlatma Metni
 
-Son Güncelleme: 11 Kasım 2026
+Son Güncelleme: 24 Aralık 2026
 
-İşbu Gizlilik Politikası ve Aydınlatma Metni, 6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") uyarınca, ChefOl uygulaması ("Uygulama") kullanıcılarının kişisel verilerinin işlenmesine ilişkin usul ve esasları belirlemek amacıyla Veri Sorumlusu sıfatıyla Özcan Orhan Demirci tarafından hazırlanmıştır.
+Bu Gizlilik Politikası ve Aydınlatma Metni, 6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") uyarınca, ChefOl uygulaması ("Uygulama") için Veri Sorumlusu sıfatıyla Özcan Orhan Demirci tarafından hazırlanmıştır.
 
-#### 1. İŞLENEN KİŞİSEL VERİLERİNİZ
+#### 1. HANGİ VERİLERİ, NASIL TOPLUYORUZ
 
-Kimlik Verileri: Ad, Soyad.
+Sizin verdikleriniz:
 
-İletişim Verileri: E-posta adresi.
+- Hesap bilgileri: e-posta, Google veya Apple ile üye olursanız adınız ve e-posta adresiniz. Misafir kullanımda istenmez; ilk tarifinizde adınızı taşımayan bir kullanıcı numarası oluşturulur.
 
-Özel Nitelikli Kişisel Veriler: Sağlık Verileriniz (Alerjiler, diyet tercihleri, besin hassasiyetleri). Sağlık verileriniz "Açık Rıza"nıza dayalı olarak sağlık ve diyet hassasiyetlerinize uygun tarif sunabilmek amacıyla işlenmektedir.
+- Sağlık verileri (özel nitelikli kişisel veri): seçerseniz alerjileriniz, besin hassasiyetleriniz, beslenme tercihleriniz ve hamilelik, emzirme, bebek veya çocuk modu. Helal gibi bir tercih inancınıza işaret edebileceği için aynı özenle korunur. Hiçbirini seçmeniz gerekmez.
 
-İşlem Güvenliği ve Analitik Veriler: Cihaz bilgileri, uygulama içi gezinim, oluşturulan tarifler vb.
+- İçerikleriniz: seçtiğiniz malzemeler, miktarları, yazdığınız istekler, tarifleriniz, notlarınız ve bildirdiğiniz tarifler.
 
-#### 2. VERİLERİN İŞLENME AMACI
+Kendiliğinden oluşanlar: kullandığınız ekranlar ve özellikler, seçilen malzemelerin adları, cihaz türü, dil ve IP adresinden çıkarılan yaklaşık (şehir düzeyinde) konum. Sağlık verileriniz bunların arasında değildir.
 
-Kişisel verileriniz, bulut yedeklemesi sağlanması, uygulamanın amacına uygun olarak yapay zeka destekli kişiselleştirilmiş hizmet (tarif) sunumu ve uygulama performansının artırılması amacıyla işlenmektedir.
+#### 2. NE İÇİN KULLANIYORUZ
 
-#### 3. KİŞİSEL VERİLERİN AKTARIMI VE YURTDIŞINA AKTARIM
+Tariflerinizi hazırlamak ve seçimlerinize göre denetlemek, üyelerin verilerini bulutta yedeklemek, bildirdiğiniz sorunları incelemek ve Uygulamayı geliştirmek için. Sağlık verileriniz yalnızca tarif ve malzeme önerilerini size göre süzmek için, açık rızanızla işlenir. Verileriniz reklam veya pazarlama için kullanılmaz, satılmaz.
 
-Uygulamamız tarif önerisi oluştururken Yapay Zeka servislerinden destek alır. Seçmiş olduğunuz malzemeler ile alerji, diyet ve besin hassasiyetleri tercihlerinizi içeren veriler hizmetin sunulabilmesi amacıyla, anonimleştirilerek kullanılsa dahi güvenli altyapı hizmetleri (Cloudflare, OpenRouter) aracılığıyla yurtdışı merkezli yapay zeka sağlayıcılarına (Google ve Anthropic) aktarılabilmektedir.
+#### 3. KİMLERE AKTARILIYOR
 
-Kişisel verileriniz reklam veya pazarlama amacıyla üçüncü şahıslara satılmaz ve paylaşılmaz.
+Tarifleri yapay zekâ hazırlar. Tarif istediğinizde malzemeleriniz, miktarları ve notlarınız, yazdığınız istek, öğün ve mutfak seçimleriniz, günün vakti, son tariflerinizin adları ve seçtiyseniz sağlık verileriniz şu şirketlere gönderilir:
 
-#### 4. VERİ SAKLAMA SÜRESİ
+- Anthropic (ABD): tarifi hazırlayan Claude modelinin sahibi.
 
-Kişisel verileriniz, hesabınız aktif olduğu sürece saklanır. Hesabınızın ve kişisel verilerinizin silinmesini talep etmeniz halinde, yasal yükümlülüklerimizin gerektirdiği (varsa) süreler istisna olmak kaydıyla, kişisel verileriniz 30 gün içerisinde kalıcı olarak silinir veya veri sahibiyle ilişkilendirilemeyecek şekilde anonimleştirilir.
+- OpenRouter (ABD) ve onun üzerinden, aynı Claude modelini kendi sunucularında çalıştıran Google veya Amazon: yalnızca Anthropic'e ulaşılamadığında.
 
-#### 5. KVKK MADDE 11 UYARINCA HAKLARINIZ
+Adınız, e-posta adresiniz ve kullanıcı numaranız bu şirketlere gönderilmez. Bu gönderim için ilk tariften önce ayrıca izniniz istenir.
 
-KVKK madde 11 uyarınca, dilediğiniz zaman Veri Sorumlusuna başvurarak kişisel verilerinizin;
+Uygulamanın çalışması için ayrıca: Cloudflare (sunucumuz; tarif isteğinizi taşır, içeriğini kaydetmeyiz) ve Google Firebase (üyelik, bulut yedeği, kullanım istatistikleri).
 
-a) İşlenip işlenmediğini öğrenme,
+Bu şirketler verilerinizi bizim adımıza işler, bu metinde anlatılan korumanın en az eşdeğerini sağlamakla yükümlüdür ve tarif isteklerinizi yapay zekâ modellerini eğitmek için kullanmaz. Sunucuları yurt dışında olabilir; aktarım açık rızanızla yapılır.
 
-b) İşlenmişse buna ilişkin bilgi talep etme,
+Uygulamanın 1.0.8 ve önceki sürümlerinde tarif istekleri Cloudflare ve OpenRouter üzerinden Google'ın (Gemma) ve Anthropic'in (Claude) modellerine gönderilir.
 
-c) İşlenme amacını ve uygun kullanılıp kullanılmadığını öğrenme,
+#### 4. NE KADAR SAKLANIYOR
 
-d) Yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme,
+Hesabınız açık olduğu sürece saklanır. Hesabınızı sildiğinizde verileriniz hemen silinir, şifreli yedeklerden de en geç 30 gün içinde çıkar. Kullanım istatistikleri en fazla 14 ay tutulur. Anthropic tarif isteklerini en geç 30 gün içinde siler; kötüye kullanım şüphesiyle işaretlenenleri daha uzun saklayabilir. Bildirdiğiniz tarifin adı, nedeni ve yorumunuz, tarifleri düzeltmek için saklanır; hesabınız silindiğinde artık kime ait olduğu bilinmez. Misafir onayının tarihi, adınız olmadan saklanır.
 
-e) Eksik veya yanlış işlenmiş olması hâlinde bunların düzeltilmesini isteme,
+#### 5. SİLME VE İZNİNİZİ GERİ ALMA
 
-f) KVKK şartları çerçevesinde silinmesini veya yok edilmesini isteme,
+- Üyeler: Profil > "Hesabımı ve Verilerimi Sil". Misafirler: Profil > "Uygulama Verilerini Sıfırla".
 
-g) Vermiş olduğunuz açık rızayı dilediğiniz zaman geri çekme haklarına sahipsiniz.
+- Uygulama yüklü değilse: <https://chefolapp.com/hesap-silme>
 
-Açık rızanızı geri çekmek veya yukarıdaki haklarınızı kullanmak için destek@chefolapp.com adresine e-posta göndermeniz yeterlidir.
+- Yapay zekâya gönderme izni ve sağlık verisi rızası: Profil > "Şefe gönderme iznim".
+
+#### 6. 18 YAŞ ALTI
+
+Uygulama 18 yaşından küçükler için değildir; kullanımları ebeveyn onayına bağlıdır.
+
+#### 7. KVKK MADDE 11 UYARINCA HAKLARINIZ
+
+Dilediğiniz zaman bize başvurarak kişisel verilerinizin işlenip işlenmediğini öğrenme, buna ilişkin bilgi isteme, işlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme, yurt içinde veya yurt dışında aktarıldığı kişileri bilme, eksik veya yanlış işlenmişse düzeltilmesini, silinmesini veya yok edilmesini isteme ve açık rızanızı geri çekme haklarına sahipsiniz.
 
 İletişim: destek@chefolapp.com
 
@@ -152,52 +160,60 @@ Contact: destek@chefolapp.com
 
 ### Privacy Policy and Clarification Text
 
-Last Updated: November 11, 2026
+Last Updated: December 24, 2026
 
-This Privacy Policy and Clarification Text has been prepared by Özcan Orhan Demirci, in the capacity of Data Controller, to determine the procedures and principles regarding the processing of personal data of the users of the ChefOl application ("App") in accordance with the Law on the Protection of Personal Data No. 6698 ("KVKK").
+This Privacy Policy and Clarification Text for the ChefOl application ("App") has been prepared by Özcan Orhan Demirci as Data Controller, in accordance with the Turkish Law on the Protection of Personal Data No. 6698 ("KVKK").
 
-#### 1. YOUR PROCESSED PERSONAL DATA
+#### 1. WHAT WE COLLECT, AND HOW
 
-Identity Data: Name, Surname.
+What you give us:
 
-Contact Data: Email address.
+- Account details: your name and email address, if you sign up with email, Google or Apple. Guests are not asked for them; with your first recipe a user number is created that does not carry your name.
 
-Special Category Personal Data: Your Health Data (Allergies, dietary preferences, food sensitivities). Your health data is processed based on your "Explicit Consent" in order to provide recipes suitable for your health and dietary sensitivities.
+- Health data (special category personal data): if you choose them, your allergies, food sensitivities, diet preferences, and pregnancy, breastfeeding, baby or child mode. A preference such as halal may point to your beliefs and is protected with the same care. You do not have to choose any of them.
 
-Transaction Security and Analytical Data: Device information, in-app navigation, generated recipes, etc.
+- Your content: the ingredients you pick, their amounts, the wishes you type, your recipes and notes, and recipes you report.
 
-#### 2. PURPOSE OF DATA PROCESSING
+What arises by itself: the screens and features you use, the names of picked ingredients, device type, language, and an approximate (city-level) location derived from your IP address. Your health data is not among these.
 
-Your personal data is processed for the purposes of providing cloud backup, delivering AI-supported personalized services (recipes) in line with the purpose of the application, and improving application performance.
+#### 2. WHAT WE USE IT FOR
 
-#### 3. TRANSFER OF PERSONAL DATA AND TRANSFER ABROAD
+To prepare your recipes and check them against your choices, to back up members' data in the cloud, to look into what you report, and to improve the App. Your health data is processed only to filter recipe and ingredient suggestions for you, with your explicit consent. Your data is not used for advertising or marketing, and it is not sold.
 
-Our application uses Artificial Intelligence services when generating recipe suggestions. The data containing your selected ingredients, and preferences regarding allergies, diet, and food sensitivities may be transferred to AI providers located abroad (Google and Anthropic) through secure infrastructure services (Cloudflare, OpenRouter), even if used anonymously, in order to provide the service.
+#### 3. WHO RECEIVES IT
 
-Your personal data is never shared or sold to third parties for advertising or marketing purposes.
+Recipes are prepared by artificial intelligence. When you ask for a recipe, your ingredients with their amounts and notes, the wish you typed, your meal and kitchen choices, the time of day, the names of your recent recipes and, if you have set them, your health data are sent to:
 
-#### 4. DATA RETENTION PERIOD
+- Anthropic (USA): the owner of the Claude model that prepares the recipe.
 
-Your personal data is stored as long as your account is active. In the event you request the deletion of your account and personal data, your personal data will be permanently deleted or anonymized within 30 days, so as not to be associated with the data subject, except for the periods required by our legal obligations (if any).
+- OpenRouter (USA) and, through it, Google or Amazon, which run the same Claude model on their own servers: only when Anthropic cannot be reached.
 
-#### 5. YOUR RIGHTS UNDER ARTICLE 11 OF KVKK
+Your name, email address and user number are not sent to these companies. Your permission for this is asked separately, before your first recipe.
 
-Pursuant to Article 11 of the KVKK, you have the right to apply to the Data Controller at any time and:
+For the App to work, also: Cloudflare (our server; it carries your recipe request, whose content we do not record) and Google Firebase (accounts, cloud backup, usage statistics).
 
-a) Learn whether your personal data is processed,
+These companies process your data on our behalf, are bound to protect it at least as well as described here, and do not use your recipe requests to train AI models. Their servers may be abroad; the transfer is made with your explicit consent.
 
-b) Request information if it has been processed,
+In versions 1.0.8 and earlier of the App, recipe requests are sent through Cloudflare and OpenRouter to the models of Google (Gemma) and Anthropic (Claude).
 
-c) Learn the purpose of processing and whether it is used appropriately,
+#### 4. HOW LONG IT IS KEPT
 
-d) Know the third parties to whom it is transferred inland or abroad,
+For as long as your account is open. When you delete your account your data is deleted at once, and leaves the encrypted backups within 30 days at the latest. Usage statistics are kept for 14 months at most. Anthropic deletes recipe requests within 30 days; those flagged for suspected misuse may be kept longer. The name of a recipe you report, your reason and your comment are kept to correct recipes; once your account is deleted it is no longer known whose they were. The date of a guest's consent is kept without a name.
 
-e) Request correction if it is processed incompletely or incorrectly,
+#### 5. DELETING YOUR DATA AND TAKING YOUR CONSENT BACK
 
-f) Request its deletion or destruction within the framework of KVKK conditions,
+- Members: Profile > "Delete My Account & Data". Guests: Profile > "Reset App Data".
 
-g) Withdraw your explicit consent at any time.
+- If the App is no longer installed: <https://chefolapp.com/hesap-silme>
 
-To withdraw your consent or exercise any of the rights listed above, simply send an email to destek@chefolapp.com.
+- Permission to send to the AI, and consent for health data: Profile > "My permission for the chef".
+
+#### 6. UNDER 18
+
+The App is not intended for people under 18; their use is subject to parental consent.
+
+#### 7. YOUR RIGHTS UNDER ARTICLE 11 OF KVKK
+
+You may contact us at any time to learn whether your personal data is processed, request information about it, learn the purpose and whether it is used accordingly, know the parties in Türkiye or abroad to whom it is transferred, have it corrected, deleted or destroyed, and withdraw your explicit consent.
 
 Contact: destek@chefolapp.com

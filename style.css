@@ -534,9 +534,15 @@ body.lang-animating .en-content {
     list-style-type: none;
 }
 
+.legal-text-body ul.dots {
+    padding-left: 20px;
+    list-style-type: disc;
+}
+
 .legal-text-body li {
     margin-bottom: 8px;
     font-size: 15px;
+    overflow-wrap: anywhere;
 }
 
 .legal-text-body strong {

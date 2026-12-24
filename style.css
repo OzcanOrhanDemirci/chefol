@@ -415,7 +415,7 @@ body.lang-animating .en-content {
     font-size: 16px;
 }
 
-/* Words, steps and lists in a card (the deletion page, "ChefOl nedir?") */
+/* Words, steps and lists in a card (the deletion page) */
 .feature-card p + p,
 .feature-card ol + p,
 .feature-card ul + p,

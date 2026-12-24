@@ -75,10 +75,10 @@ This repository is the source of **[chefolapp.com](https://chefolapp.com)**, Che
 
 <a href="https://chefolapp.com"><img src=".github/readme/desktop.png" width="100%" alt="The ChefOl website on a desktop: English hero, app preview and store links, dark theme"></a>
 
-- **Introduction and downloads:** a hero with an app preview, feature cards and a second download banner for both stores. The cards cover recipes, allergy and intolerance preferences, measurements, ingredients, chef customization, cooking mode, diets, a recipe editor and Baby Mode; two more say what ChefOl is and who made it.
-- **Turkish and English:** a language toggle for the page copy, the legal texts and matching app mockups; an address ending in `?lang=en` opens in English.
+- **Introduction and downloads:** a hero with an app preview, feature cards and a second download banner for both stores. The cards cover recipes, allergy and intolerance preferences, measurements, ingredients, chef customization, cooking mode, diets, a recipe editor and Baby Mode.
+- **Turkish and English:** a language toggle for the page copy, the legal texts and matching app mockups.
 - **Dark and light themes:** matching colours, logos and mockups. The first theme follows the system; language and theme are remembered in the browser.
-- **Legal and support:** expandable Terms of Service and Privacy Policy, each with an address that opens it, how to delete an account with or without the app at [chefolapp.com/hesap-silme](https://chefolapp.com/hesap-silme), an email contact in the footer, and the legal texts as their own page at [chefolapp.com/legal_texts](https://chefolapp.com/legal_texts).
+- **Legal and support:** expandable Terms of Service and Privacy Policy, an email contact in the footer, and the legal texts as their own page at [chefolapp.com/legal_texts](https://chefolapp.com/legal_texts).
 - **Details:** scroll reveals, a footer logo that returns to the top, social preview metadata, favicons, a web manifest and a bilingual 404 page.
 
 Plain HTML, CSS and vanilla JavaScript: no framework, no package installation, no build step. Plus Jakarta Sans from Google Fonts. No analytics scripts and no cookies; `localStorage` keeps the language and theme. GitHub Pages serves it through its Jekyll build from the root of `main`, on the custom domain in `CNAME`, with HTTPS enforced. Jekyll skips folders whose names start with a dot, so this page's pictures and the scripts that make them live under `.github/` and never reach the site.
@@ -91,13 +91,11 @@ Plain HTML, CSS and vanilla JavaScript: no framework, no package installation, n
 - `index.html`: the landing page, store links and the bilingual legal accordions
 - `style.css`: responsive layout, themes and animations
 - `script.js`: language, theme, accordions and scroll behaviour
-- `hesap-silme.html`: how to delete an account and its data
 - `404.html`: the not-found page
 - `legal_texts.md`: the Turkish and English legal texts as a page of their own
 - `CNAME`: the GitHub Pages custom domain
 - `assets/`: logos, app mockups, the social preview image, favicons and the web manifest
 - `.github/readme/`: the website screenshot above
-- `.github/site/`: the script that holds the legal texts to the words of the app and puts the site live
 - `.github/showcase/`: the rest of this page's pictures, the scripts that build them and `UPDATING.md`
 
 Open `index.html` directly, or serve the repository root and visit http://localhost:8000 (Google Fonts needs a connection):
@@ -192,10 +190,10 @@ Uygulamanın ve proxy'nin kaynak kodu gizli; bu depo web sitesini içerir, onlar
 
 Bu depo ChefOl'un marka sitesi **[chefolapp.com](https://chefolapp.com)**'un kaynağıdır. Mağaza sayfalarının bağlandığı Kullanım Koşulları ve Gizlilik Politikası ile destek iletişimi de buradan yayınlanır.
 
-- **Tanıtım ve indirme:** uygulama önizlemeli bir giriş, özellik kartları ve iki mağazaya giden ikinci bir indirme alanı. Kartlar tarifleri, alerji ve intolerans tercihlerini, ölçüleri, malzemeleri, şef ayarlarını, pişirme modunu, beslenme tarzlarını, tarif düzenleyiciyi ve Bebek Modu'nu anlatır; iki kart da ChefOl'un ne olduğunu ve kimin yaptığını söyler.
-- **Türkçe ve İngilizce:** sayfa metni, yasal metinler ve uygulama görselleri için dil düğmesi; sonu `?lang=en` olan adres İngilizce açılır.
+- **Tanıtım ve indirme:** uygulama önizlemeli bir giriş, özellik kartları ve iki mağazaya giden ikinci bir indirme alanı. Kartlar tarifleri, alerji ve intolerans tercihlerini, ölçüleri, malzemeleri, şef ayarlarını, pişirme modunu, beslenme tarzlarını, tarif düzenleyiciyi ve Bebek Modu'nu anlatır.
+- **Türkçe ve İngilizce:** sayfa metni, yasal metinler ve uygulama görselleri için dil düğmesi.
 - **Koyu ve açık tema:** uyumlu renkler, logolar ve görseller. İlk tema sistemi izler; dil ve tema tarayıcıda hatırlanır.
-- **Yasal metinler ve destek:** kendi adresleriyle açılan Kullanım Koşulları ve Gizlilik Politikası, uygulamayla ya da uygulamasız hesap silme sayfası ([chefolapp.com/hesap-silme](https://chefolapp.com/hesap-silme)), altbilgide e-posta iletişimi ve yasal metinlerin kendi sayfası: [chefolapp.com/legal_texts](https://chefolapp.com/legal_texts).
+- **Yasal metinler ve destek:** açılır Kullanım Koşulları ve Gizlilik Politikası, altbilgide e-posta iletişimi ve yasal metinlerin kendi sayfası: [chefolapp.com/legal_texts](https://chefolapp.com/legal_texts).
 - **Ayrıntılar:** kaydırınca beliren bölümler, başa dönen altbilgi logosu, sosyal önizleme bilgileri, favicon'lar, web manifesti ve iki dilli bir 404 sayfası.
 
 Düz HTML, CSS ve JavaScript: çatı yok, paket kurulumu yok, derleme adımı yok. Analitik betiği ve çerez yok; dil ve tema `localStorage`'da tutulur. Siteyi GitHub Pages, `main` dalının kökünden Jekyll ile, `CNAME`'deki alan adında ve zorunlu HTTPS ile yayınlar. Jekyll adı noktayla başlayan klasörleri atladığı için bu sayfanın görselleri ve onları üreten betikler `.github/` altında durur ve siteye hiç çıkmaz.

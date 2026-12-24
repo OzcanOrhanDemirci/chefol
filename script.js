@@ -39,14 +39,13 @@ document.addEventListener('DOMContentLoaded', () => {
     const langTrSpan = document.getElementById('lang-tr');
     const langEnSpan = document.getElementById('lang-en');
 
-    // The language of the first sight: the address (?lang=en), then what the visitor chose before, then the page's own
-    // default. That is Turkish; a page with data-lang-auto (the deletion page, which the stores and the app open for
-    // readers of both languages) takes the browser's language instead.
-    const askedLang = new URLSearchParams(location.search).get('lang');
+    // The language of the first sight: what the visitor chose before, else the page's own default. That is Turkish; a
+    // page with data-lang-auto (the deletion page, which the stores and the app open for readers of both languages)
+    // takes the browser's language instead.
     const langs = ['tr', 'en'];
-    let startLang = langs.includes(askedLang) ? askedLang : null;
+    let startLang = null;
     try {
-        startLang = startLang || localStorage.getItem('chefol_lang');
+        startLang = localStorage.getItem('chefol_lang');
     } catch (e) { }
     if (!startLang && htmlElement.hasAttribute('data-lang-auto')) {
         startLang = /^tr\b/i.test(navigator.language || '') ? 'tr' : 'en';
@@ -114,7 +113,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // An address that ends in #gizlilik or #kosullar opens that text: the footer and the deletion page point there.
+    // An address that ends in #gizlilik opens that text: the footer and the deletion page point there.
     function openFromAddress() {
         const item = document.getElementById(location.hash.slice(1));
         if (!item || !item.classList.contains('accordion-item')) return;
